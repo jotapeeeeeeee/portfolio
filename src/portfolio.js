@@ -4,6 +4,18 @@
 
 import emoji from "react-easy-emoji";
 import splashAnimation from "./assets/lottie/splashAnimation"; // Rename to your file name for custom animation
+import awsLogo from "./assets/images/awslogo.png";
+import ibmLogo from "./assets/images/ibmlogo.png";
+import efsetLogo from "./assets/images/efsetlogo.png";
+import mindriftLogo from "./assets/images/mindriftlogo.avif";
+import ipsstLogo from "./assets/images/ipsstlogo.jpg";
+import untLogo from "./assets/images/untlogo.jpg";
+import googleLogo from "./assets/images/googlelogo.webp";
+import databricksLogo from "./assets/images/databricksLogo.svg";
+import pandasLogo from "./assets/images/pandasLogo.svg";
+import javaLogo from "./assets/images/javaLogo.svg";
+import pysparkLogo from "./assets/images/pysparkLogo.svg";
+import powerBiLogo from "./assets/images/powerBiLogo.svg";
 
 // Splash Screen
 
@@ -20,43 +32,39 @@ const illustration = {
 };
 
 const greeting = {
-  username: "Saad Pasta",
-  title: "Hi all, I'm Saad",
+  username: "Juan Pablo Toledo",
+  title: "Hola, soy Juan Pablo Toledo",
   subTitle: emoji(
-    "A passionate Full Stack Software Developer 🚀 having an experience of building Web and Mobile applications with JavaScript / Reactjs / Nodejs / React Native and some other cool libraries and frameworks."
+    "Estudiante de Ingeniería en Computación orientado a la ingeniería y el análisis de datos. Construyo pipelines ETL, dashboards y soluciones con Python, SQL, PySpark, Databricks y AWS, combinando precisión técnica con impacto operativo."
   ),
   resumeLink:
-    "https://drive.google.com/file/d/1ofFdKF_mqscH8WvXkSObnVvC9kK7Ldlu/view?usp=sharing", // Set to empty to hide the button
+    "https://docs.google.com/document/d/14x59lq3NDQR9ixTnmt00Wi5F5SstoxiG/edit?usp=drive_link&ouid=106832096530906470869&rtpof=true&sd=true", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
 // Social Media Links
 
 const socialMediaLinks = {
-  github: "https://github.com/saadpasta",
-  linkedin: "https://www.linkedin.com/in/saadpasta/",
-  gmail: "saadpasta70@gmail.com",
-  gitlab: "https://gitlab.com/saadpasta",
-  facebook: "https://www.facebook.com/saad.pasta7",
-  medium: "https://medium.com/@saadpasta",
-  stackoverflow: "https://stackoverflow.com/users/10422806/saad-pasta",
-  // Instagram, Twitter and Kaggle are also supported in the links!
-  // To customize icons and social links, tweak src/components/SocialMedia
+  github: "https://github.com/jotapeeeeeeee",
+  linkedin: "https://www.linkedin.com/in/juan-pablo-toledo-860636278/",
+  gmail: "jptoledo1302@gmail.com",
   display: true // Set true to display this section, defaults to false
 };
 
 // Skills Section
 
 const skillsSection = {
-  title: "What I do",
-  subTitle: "CRAZY FULL STACK DEVELOPER WHO WANTS TO EXPLORE EVERY TECH STACK",
+  title: "Lo que hago",
+  subTitle: "INGENIERÍA DE DATOS, ANALÍTICA Y SOLUCIONES DIGITALES",
   skills: [
     emoji(
-      "⚡ Develop highly interactive Front end / User Interfaces for your web and mobile applications"
+      "⚡ Diseño y automatizo pipelines ETL/ELT para transformar datos en información confiable"
     ),
-    emoji("⚡ Progressive Web Applications ( PWA ) in normal and SPA Stacks"),
     emoji(
-      "⚡ Integration of third party services such as Firebase/ AWS / Digital Ocean"
+      "⚡ Desarrollo dashboards de KPIs con SQL, Power BI y Tableau para apoyar decisiones"
+    ),
+    emoji(
+      "⚡ Combino procesamiento Big Data, cloud computing y control de calidad para mejorar procesos"
     )
   ],
 
@@ -65,56 +73,49 @@ https://fontawesome.com/icons?d=gallery */
 
   softwareSkills: [
     {
-      skillName: "html-5",
-      fontAwesomeClassname: "fab fa-html5"
+      skillName: "python",
+      fontAwesomeClassname: "fab fa-python"
     },
     {
-      skillName: "css3",
-      fontAwesomeClassname: "fab fa-css3-alt"
-    },
-    {
-      skillName: "sass",
-      fontAwesomeClassname: "fab fa-sass"
-    },
-    {
-      skillName: "JavaScript",
-      fontAwesomeClassname: "fab fa-js"
-    },
-    {
-      skillName: "reactjs",
-      fontAwesomeClassname: "fab fa-react"
-    },
-    {
-      skillName: "nodejs",
-      fontAwesomeClassname: "fab fa-node"
-    },
-    {
-      skillName: "swift",
-      fontAwesomeClassname: "fab fa-swift"
-    },
-    {
-      skillName: "npm",
-      fontAwesomeClassname: "fab fa-npm"
-    },
-    {
-      skillName: "sql-database",
+      skillName: "sql",
       fontAwesomeClassname: "fas fa-database"
+    },
+    {
+      skillName: "pyspark",
+      fontAwesomeClassname: "fas fa-bolt",
+      image: pysparkLogo
+    },
+    {
+      skillName: "databricks",
+      fontAwesomeClassname: "fas fa-table",
+      image: databricksLogo
     },
     {
       skillName: "aws",
       fontAwesomeClassname: "fab fa-aws"
     },
     {
-      skillName: "firebase",
-      fontAwesomeClassname: "fas fa-fire"
+      skillName: "power-bi",
+      fontAwesomeClassname: "fas fa-chart-bar",
+      image: powerBiLogo
     },
     {
-      skillName: "python",
-      fontAwesomeClassname: "fab fa-python"
+      skillName: "pandas",
+      fontAwesomeClassname: "fas fa-chart-line",
+      image: pandasLogo
     },
     {
-      skillName: "docker",
-      fontAwesomeClassname: "fab fa-docker"
+      skillName: "git",
+      fontAwesomeClassname: "fab fa-git-alt"
+    },
+    {
+      skillName: "html-css",
+      fontAwesomeClassname: "fab fa-html5"
+    },
+    {
+      skillName: "java-c",
+      fontAwesomeClassname: "fas fa-code",
+      image: javaLogo
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -126,23 +127,12 @@ const educationInfo = {
   display: true, // Set false to hide this section, defaults to true
   schools: [
     {
-      schoolName: "Harvard University",
-      logo: require("./assets/images/harvardLogo.png"),
-      subHeader: "Master of Science in Computer Science",
-      duration: "September 2017 - April 2019",
-      desc: "Participated in the research of XXX and published 3 papers.",
-      descBullets: [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
-      ]
-    },
-    {
-      schoolName: "Stanford University",
-      logo: require("./assets/images/stanfordLogo.png"),
-      subHeader: "Bachelor of Science in Computer Science",
-      duration: "September 2013 - April 2017",
-      desc: "Ranked top 10% in the program. Took courses about Software Engineering, Web Security, Operating Systems, ...",
-      descBullets: ["Lorem ipsum dolor sit amet, consectetur adipiscing elit"]
+      schoolName: "Universidad Nacional de Tucumán",
+      logo: untLogo,
+      subHeader: "Ingeniería en Computación",
+      duration: "2022 - Presente",
+      desc: "Formación en programación, estructuras de datos, algoritmos, bases de datos y desarrollo de sistemas.",
+      descBullets: []
     }
   ]
 };
@@ -153,16 +143,20 @@ const techStack = {
   viewSkillBars: true, //Set it to true to show Proficiency Section
   experience: [
     {
-      Stack: "Frontend/Design", //Insert stack or technology you have experience in
-      progressPercentage: "90%" //Insert relative proficiency in percentage
+      Stack: "Python / SQL",
+      progressPercentage: "85%"
     },
     {
-      Stack: "Backend",
-      progressPercentage: "70%"
+      Stack: "Data Engineering / ETL",
+      progressPercentage: "80%"
     },
     {
-      Stack: "Programming",
-      progressPercentage: "60%"
+      Stack: "Data Analytics / BI",
+      progressPercentage: "75%"
+    },
+    {
+      Stack: "AI Engineering",
+      progressPercentage: "80%"
     }
   ],
   displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
@@ -174,29 +168,26 @@ const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
-      role: "Software Engineer",
-      company: "Facebook",
-      companylogo: require("./assets/images/facebookLogo.png"),
-      date: "June 2018 – Present",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      role: "Anotador de datos y entrenador de IA",
+      company: "Mindrift (Remoto)",
+      companylogo: mindriftLogo,
+      date: "Mayo 2024 – Noviembre 2024",
+      desc: "Refiné más de 1.000 respuestas generadas por IA para mejorar precisión, empatía y alineación con la marca.",
       descBullets: [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
+        "Mantuve una tasa de defectos inferior al 2% aplicando criterios estrictos de control de calidad.",
+        "Colaboré con equipos de revisión para estandarizar criterios y reducir inconsistencias."
       ]
     },
     {
-      role: "Front-End Developer",
-      company: "Quora",
-      companylogo: require("./assets/images/quoraLogo.png"),
-      date: "May 2017 – May 2018",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    },
-    {
-      role: "Software Engineer Intern",
-      company: "Airbnb",
-      companylogo: require("./assets/images/airbnbLogo.png"),
-      date: "Jan 2015 – Sep 2015",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      role: "Asistente Administrativo: Validación de Datos y Soporte al Cliente",
+      company: "IPSST",
+      companylogo: ipsstLogo,
+      date: "Enero 2023 – Diciembre 2023",
+      desc: "Desarrollé scripts ETL con Python y Pandas para limpiar y validar más de 50 registros sanitarios diarios, reduciendo el tiempo de procesamiento un 40%.",
+      descBullets: [
+        "Construí pipelines de ingesta y visualización con Power BI y SQL para seguir volumen de casos, rendimiento y FCR.",
+        "Mantuve el 100% de cumplimiento en auditorías y coordiné la resolución de discrepancias entre equipos."
+      ]
     }
   ]
 };
@@ -212,29 +203,65 @@ const openSource = {
 // Some big projects you have worked on
 
 const bigProjects = {
-  title: "Big Projects",
-  subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR TECH",
+  title: "Proyectos destacados",
+  subtitle: "PROYECTOS DE INGENIERÍA DE DATOS, ANALÍTICA Y DESARROLLO DE SOFTWARE",
   projects: [
     {
-      image: require("./assets/images/saayaHealthLogo.webp"),
-      projectName: "Saayahealth",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      image: "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=900&q=80",
+      projectName: "Pipeline de datos de películas",
+      projectDesc: "Pipeline ETL de extremo a extremo con arquitectura Medallion para transformar más de un millón de registros de películas con PySpark, Databricks, Delta Lake y Power BI.",
       footerLink: [
         {
-          name: "Visit Website",
-          url: "http://saayahealth.com/"
+          name: "Ver repositorio",
+          url: "https://github.com/jotapeeeeeeee/MOVIE-ANALISIS-DATA-PROJECT"
         }
-        //  you can add extra buttons here.
       ]
     },
     {
-      image: require("./assets/images/nextuLogo.webp"),
-      projectName: "Nextu",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      image: "https://images.unsplash.com/photo-1559526324-593bc073d938?w=900&q=80",
+      projectName: "Pipeline de datos financieros del BCRA",
+      projectDesc: "Extracción y transformación de datos económicos desde la API del Banco Central de la República Argentina, con Python, PySpark y tablas Delta.",
       footerLink: [
         {
-          name: "Visit Website",
-          url: "http://nextu.se/"
+          name: "Ver repositorio",
+          url: "https://github.com/jotapeeeeeeee/PROYECTO_BCRA"
+        }
+      ]
+    },
+    {
+      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&q=80",
+      projectName: "FDN-REPORT: dashboard industrial",
+      projectDesc: "Dashboard interactivo para analizar producción industrial, eficiencia de líneas, calidad y tendencias temporales.",
+      footerLink: [
+        {
+          name: "Ver repositorio",
+          url: "https://github.com/jotapeeeeeeee/FDN-REPORT"
+        }
+      ]
+    },
+    {
+      image: "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=900&q=80",
+      projectName: "Sistemas de gestión en C y Java",
+      projectDesc: "Proyectos académicos con estructuras dinámicas, algoritmos de búsqueda y ordenamiento, persistencia en archivos y arquitectura MVC.",
+      footerLink: [
+        {
+          name: "Ver repositorio C",
+          url: "https://github.com/jotapeeeeeeee/G07---RodriguezToledo"
+        },
+        {
+          name: "Ver repositorio Java",
+          url: "https://github.com/jotapeeeeeeee/Trabajo-Finalizado-MVC"
+        }
+      ]
+    },
+    {
+      image: "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=900&q=80",
+      projectName: "Secretaría de Adicciones",
+      projectDesc: "Rediseño responsive de un sitio gubernamental con foco en accesibilidad, UX, Flexbox, Grid y animaciones.",
+      footerLink: [
+        {
+          name: "Ver repositorio",
+          url: "https://github.com/jotapeeeeeeee/Secretaria-Adicciones"
         }
       ]
     }
@@ -246,56 +273,67 @@ const bigProjects = {
 // Include certificates, talks etc
 
 const achievementSection = {
-  title: emoji("Achievements And Certifications 🏆 "),
-  subtitle:
-    "Achievements, Certifications, Award Letters and Some Cool Stuff that I have done !",
+  title: emoji("Logros y certificaciones"),
+  subtitle: "Formación y certificaciones que respaldan mi perfil técnico y profesional.",
 
   achievementsCards: [
     {
-      title: "Google Code-In Finalist",
-      subtitle:
-        "First Pakistani to be selected as Google Code-in Finalist from 4000 students from 77 different countries.",
-      image: require("./assets/images/codeInLogo.webp"),
-      imageAlt: "Google Code-In Logo",
+      title: "Fundamentos de Inteligencia Artificial de AWS",
+      subtitle: "Certificación de Amazon Web Services en fundamentos de inteligencia artificial.",
+      image: awsLogo,
+      imageAlt: "AWS",
       footerLink: [
         {
-          name: "Certification",
-          url: "https://drive.google.com/file/d/0B7kazrtMwm5dYkVvNjdNWjNybWJrbndFSHpNY2NFV1p4YmU0/view?usp=sharing"
-        },
-        {
-          name: "Award Letter",
-          url: "https://drive.google.com/file/d/0B7kazrtMwm5dekxBTW5hQkg2WXUyR3QzQmR0VERiLXlGRVdF/view?usp=sharing"
-        },
-        {
-          name: "Google Code-in Blog",
-          url: "https://opensource.googleblog.com/2019/01/google-code-in-2018-winners.html"
+          name: "Ver certificación",
+          url: "https://www.linkedin.com/in/juan-pablo-toledo-860636278/details/certifications/"
         }
       ]
     },
     {
-      title: "Google Assistant Action",
-      subtitle:
-        "Developed a Google Assistant Action JavaScript Guru that is available on 2 Billion devices world wide.",
-      image: require("./assets/images/googleAssistantLogo.webp"),
-      imageAlt: "Google Assistant Action Logo",
+      title: "Ingeniería de Datos en AWS",
+      subtitle: "Certificación de Amazon Web Services enfocada en ingeniería de datos en la nube.",
+      image: awsLogo,
+      imageAlt: "AWS",
       footerLink: [
         {
-          name: "View Google Assistant Action",
-          url: "https://assistant.google.com/services/a/uid/000000100ee688ee?hl=en"
+          name: "Ver certificación",
+          url: "https://www.linkedin.com/in/juan-pablo-toledo-860636278/details/certifications/"
         }
       ]
     },
-
     {
-      title: "PWA Web App Developer",
-      subtitle: "Completed Certifcation from SMIT for PWA Web App Development",
-      image: require("./assets/images/pwaLogo.webp"),
-      imageAlt: "PWA Logo",
+      title: "Certificado Profesional de Ciencia de Datos de IBM",
+      subtitle: "Certificación profesional de IBM y Coursera en ciencia de datos.",
+      image: ibmLogo,
+      imageAlt: "Data Science",
       footerLink: [
-        {name: "Certification", url: ""},
         {
-          name: "Final Project",
-          url: "https://pakistan-olx-1.firebaseapp.com/"
+          name: "Ver certificación",
+          url: "https://www.linkedin.com/in/juan-pablo-toledo-860636278/details/certifications/"
+        }
+      ]
+    },
+    {
+      title: "Certificaciones Google",
+      subtitle: "Google Analytics, Google Cybersecurity y Google UX Design.",
+      image: googleLogo,
+      imageAlt: "Google",
+      footerLink: [
+        {
+          name: "Ver certificaciones",
+          url: "https://www.linkedin.com/in/juan-pablo-toledo-860636278/details/certifications/"
+        }
+      ]
+    },
+    {
+      title: "Inglés avanzado C1 de EF SET",
+      subtitle: "Certificación de inglés avanzado C1 de EF Education First.",
+      image: efsetLogo,
+      imageAlt: "English C1",
+      footerLink: [
+        {
+          name: "Ver certificación",
+          url: "https://www.linkedin.com/in/juan-pablo-toledo-860636278/details/certifications/"
         }
       ]
     }
@@ -306,10 +344,10 @@ const achievementSection = {
 // Blogs Section
 
 const blogSection = {
-  title: "Blogs",
+  title: "Blog",
   subtitle:
-    "With Love for Developing cool stuff, I love to write and teach others what I have learnt.",
-  displayMediumBlogs: "true", // Set true to display fetched medium blogs instead of hardcoded ones
+    "Me gusta desarrollar proyectos y compartir lo que aprendo.",
+  displayMediumBlogs: false, // Set true to display fetched medium blogs instead of hardcoded ones
   blogs: [
     {
       url: "https://blog.usejournal.com/create-a-google-assistant-action-and-win-a-google-t-shirt-and-cloud-credits-4a8d86d76eae",
@@ -319,12 +357,12 @@ const blogSection = {
     },
     {
       url: "https://medium.com/@saadpasta/why-react-is-the-best-5a97563f423e",
-      title: "Why REACT is The Best?",
+      title: "¿Por qué React es una gran opción?",
       description:
-        "React is a JavaScript library for building User Interface. It is maintained by Facebook and a community of individual developers and companies."
+        "React es una biblioteca de JavaScript para construir interfaces de usuario."
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Talks Sections
@@ -343,7 +381,7 @@ const talkSection = {
       event_url: "https://www.facebook.com/events/2339906106275053/"
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Podcast Section
@@ -356,34 +394,34 @@ const podcastSection = {
   podcast: [
     "https://anchor.fm/codevcast/embed/episodes/DevStory---Saad-Pasta-from-Karachi--Pakistan-e9givv/a-a15itvo"
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Resume Section
 const resumeSection = {
-  title: "Resume",
-  subtitle: "Feel free to download my resume",
+  title: "Currículum",
+  subtitle: "Descarga mi currículum",
 
   // Please Provide with Your Podcast embeded Link
   display: true // Set false to hide this section, defaults to true
 };
 
 const contactInfo = {
-  title: emoji("Contact Me ☎️"),
+  title: emoji("Contacto ☎️"),
   subtitle:
-    "Discuss a project or just want to say hi? My Inbox is open for all.",
-  number: "+92-0000000000",
-  email_address: "saadpasta70@gmail.com"
+    "¿Tienes una propuesta o quieres conversar sobre datos y tecnología? Estoy disponible para escucharte.",
+  number: "+54 9 381 332-9564",
+  email_address: "jptoledo1302@gmail.com"
 };
 
 // Twitter Section
 
 const twitterDetails = {
   userName: "twitter", //Replace "twitter" with your twitter username without @
-  display: true // Set true to display this section, defaults to false
+  display: false // Set true to display this section, defaults to false
 };
 
-const isHireable = false; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer
+const isHireable = true; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer
 
 export {
   illustration,

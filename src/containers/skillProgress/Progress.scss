@@ -28,6 +28,7 @@
 }
 .skills-container {
   display: flex;
+  align-items: center;
   width: 90%;
   padding: 20px 10px;
   margin: 0px auto;
@@ -50,8 +51,9 @@
     line-height: 4rem;
   }
   .skills-image {
-    display: none;
+    display: block;
     order: 2;
+    align-self: center;
   }
 }
 
@@ -64,7 +66,8 @@
     margin: 20px;
   }
   .skills-image {
-    display: none;
+    display: block;
     order: 2;
+    align-self: center;
   }
 }

@@ -15,15 +15,22 @@
 .contact-title {
   font-size: 65px;
   font-weight: 400;
+  margin-bottom: 0.5rem;
 }
 
 .contact-detail,
 .contact-detail-email {
-  margin-top: 20px;
-  font-size: 40px;
+  font-size: 15px;
   font-weight: 400;
   color: $subTitle;
   text-decoration: none;
+}
+
+.contact-detail-label {
+  color: $subTitle;
+  font-size: 15px;
+  font-weight: 600;
+  min-width: 5rem;
 }
 
 .contact-detail:hover,
@@ -35,10 +42,62 @@
 
 .contact-subtitle {
   text-transform: uppercase;
+  color: $cardSubtitle;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.5;
+  margin: 0;
 }
 
 .contact-text-div {
-  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 2rem;
+}
+
+.contact-detail-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.contact-details-location {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.remote-location {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-left: 1rem;
+  color: $subTitle;
+  font-size: 15px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.remote-location i {
+  color: $subTitle;
+}
+
+.dark-mode .remote-location span {
+  color: $textColorDark;
+}
+
+.contact-detail-row + .contact-detail-row {
+  margin-top: 0.1rem;
+}
+
+.contact-text-div > .social-media-div {
+  margin-top: 0.5rem;
 }
 
 .contact-margin-top {
@@ -50,6 +109,27 @@
   height: auto;
   margin-left: 1.5rem;
   margin-top: -4rem;
+}
+
+.contact-image-div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.contact-message-image {
+  width: 52%;
+}
+
+.contact-profile-image {
+  width: min(230px, 42%);
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+  border: 5px solid $skillsColor;
+  box-shadow: 0 10px 24px $lightBoxShadowDark;
 }
 
 /* Media Query */
@@ -66,22 +146,39 @@
   }
 
   .contact-subtitle {
-    font-size: 16px;
+    font-size: 15px;
+    font-weight: 300;
     line-height: normal;
     text-align: center;
   }
 
   .contact-text-div {
     text-align: center;
-    margin-top: 1.5rem;
+    margin-top: 2rem;
+    align-items: center;
+  }
+
+  .contact-details-location {
+    width: 100%;
   }
 
   .contact-detail,
-  .contact-detail-email {
-    font-size: 20px;
+  .contact-detail-email,
+  .contact-detail-label {
+    font-size: 14px;
   }
 
   .contact-image-div {
-    display: none;
+    display: flex;
+    margin-top: 2rem;
+    gap: 1rem;
+  }
+
+  .contact-message-image {
+    width: 50%;
+  }
+
+  .contact-profile-image {
+    width: min(180px, 42%);
   }
 }

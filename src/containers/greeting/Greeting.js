@@ -39,15 +39,14 @@ export default function Greeting() {
               <div id="resume" className="empty-div"></div>
               <SocialMedia />
               <div className="button-greeting-div">
-                <Button text="Contact me" href="#contact" />
+                <Button text="Contacto" href="#contact" />
                 {greeting.resumeLink && (
-                  <a
+                  <Button
+                    text="Descargar mi currículum"
                     href={require("./resume.pdf")}
-                    download="Resume.pdf"
+                    download="Juan_Pablo_Toledo_CV.pdf"
                     className="download-link-button"
-                  >
-                    <Button text="Download my resume" />
-                  </a>
+                  />
                 )}
               </div>
             </div>

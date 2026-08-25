@@ -19,13 +19,32 @@
   color: $subTitle;
 }
 
+.software-skill-inline > img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  filter: grayscale(1) brightness(0) opacity(0.47);
+  transition: 0.2s ease-in;
+}
+
 .software-skill-inline > i:hover {
   color: $skillsColor;
+}
+.software-skill-inline:hover > img {
+  filter: grayscale(1) opacity(1) brightness(0.8) sepia(1) saturate(5)
+    hue-rotate(225deg);
+}
+.dark-mode .software-skill-inline > img {
+  filter: grayscale(1) brightness(0) invert(1) opacity(0.55);
+}
+.dark-mode .software-skill-inline:hover > img {
+  filter: grayscale(1) opacity(1) brightness(0.8) sepia(1) saturate(5)
+    hue-rotate(225deg);
 }
 .software-skill-inline > p {
   color: $subTitle;
   font-size: 10px;
 }
-.software-skill-inline > i:hover ~ p {
+.software-skill-inline:hover > p {
   color: $skillsColor;
 }

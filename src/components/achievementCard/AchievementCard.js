@@ -16,7 +16,7 @@ export default function AchievementCard({cardInfo, isDark}) {
       <div className="certificate-image-div">
         <img
           src={cardInfo.image}
-          alt={cardInfo.imageAlt || "Card Thumbnail"}
+          alt={cardInfo.imageAlt || "Imagen de la tarjeta"}
           className="card-image"
         ></img>
       </div>

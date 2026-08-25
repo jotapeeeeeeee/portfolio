@@ -29,38 +29,53 @@ export default function Contact() {
                 isDark ? "dark-mode contact-text-div" : "contact-text-div"
               }
             >
-              {contactInfo.number && (
-                <>
-                  <a
-                    className="contact-detail"
-                    href={"tel:" + contactInfo.number}
-                  >
-                    {contactInfo.number}
-                  </a>
-                  <br />
-                  <br />
-                </>
-              )}
-              <a
-                className="contact-detail-email"
-                href={"mailto:" + contactInfo.email_address}
-              >
-                {contactInfo.email_address}
-              </a>
-              <br />
-              <br />
+              <div className="contact-details-location">
+                <div className="contact-details">
+                  {contactInfo.number && (
+                    <div className="contact-detail-row">
+                      <span className="contact-detail-label">Teléfono:</span>
+                      <a
+                        className="contact-detail"
+                        href={"tel:" + contactInfo.number}
+                      >
+                        {contactInfo.number}
+                      </a>
+                    </div>
+                  )}
+                  <div className="contact-detail-row">
+                    <span className="contact-detail-label">Gmail:</span>
+                    <a
+                      className="contact-detail-email"
+                      href={"mailto:" + contactInfo.email_address}
+                    >
+                      {contactInfo.email_address}
+                    </a>
+                  </div>
+                </div>
+                <div className="remote-location">
+                  <i className="fas fa-map-marker-alt"></i>
+                  <span>Remote</span>
+                </div>
+              </div>
               <SocialMedia />
             </div>
           </div>
           <div className="contact-image-div">
-            {illustration.animated ? (
-              <DisplayLottie animationData={email} />
-            ) : (
-              <img
-                alt="Man working"
-                src={require("../../assets/images/contactMailDark.svg")}
-              ></img>
-            )}
+            <div className="contact-message-image">
+              {illustration.animated ? (
+                <DisplayLottie animationData={email} />
+              ) : (
+                <img
+                  alt="Mensaje de contacto"
+                  src={require("../../assets/images/contactMailDark.svg")}
+                ></img>
+              )}
+            </div>
+            <img
+              className="contact-profile-image"
+              alt="Juan Pablo Toledo"
+              src={require("../../assets/images/profilePhoto.jpeg")}
+            />
           </div>
         </div>
       </div>
