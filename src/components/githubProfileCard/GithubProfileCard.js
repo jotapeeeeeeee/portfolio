@@ -43,7 +43,8 @@ export default function GithubProfileCard({prof}) {
             )}
             <div className="opp-div">
               <span className="desc-prof">
-                Disponible para oportunidades: {prof.hireable === "Yes" ? "Sí" : "No"}
+                Disponible para oportunidades:{" "}
+                {prof.hireable === "Yes" ? "Sí" : "No"}
               </span>
             </div>
             <SocialMedia />

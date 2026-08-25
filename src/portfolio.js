@@ -204,12 +204,15 @@ const openSource = {
 
 const bigProjects = {
   title: "Proyectos destacados",
-  subtitle: "PROYECTOS DE INGENIERÍA DE DATOS, ANALÍTICA Y DESARROLLO DE SOFTWARE",
+  subtitle:
+    "PROYECTOS DE INGENIERÍA DE DATOS, ANALÍTICA Y DESARROLLO DE SOFTWARE",
   projects: [
     {
-      image: "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=900&q=80",
+      image:
+        "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=900&q=80",
       projectName: "Pipeline de datos de películas",
-      projectDesc: "Pipeline ETL de extremo a extremo con arquitectura Medallion para transformar más de un millón de registros de películas con PySpark, Databricks, Delta Lake y Power BI.",
+      projectDesc:
+        "Pipeline ETL de extremo a extremo con arquitectura Medallion para transformar más de un millón de registros de películas con PySpark, Databricks, Delta Lake y Power BI.",
       footerLink: [
         {
           name: "Ver repositorio",
@@ -218,9 +221,11 @@ const bigProjects = {
       ]
     },
     {
-      image: "https://images.unsplash.com/photo-1559526324-593bc073d938?w=900&q=80",
+      image:
+        "https://images.unsplash.com/photo-1559526324-593bc073d938?w=900&q=80",
       projectName: "Pipeline de datos financieros del BCRA",
-      projectDesc: "Extracción y transformación de datos económicos desde la API del Banco Central de la República Argentina, con Python, PySpark y tablas Delta.",
+      projectDesc:
+        "Extracción y transformación de datos económicos desde la API del Banco Central de la República Argentina, con Python, PySpark y tablas Delta.",
       footerLink: [
         {
           name: "Ver repositorio",
@@ -229,9 +234,11 @@ const bigProjects = {
       ]
     },
     {
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&q=80",
+      image:
+        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&q=80",
       projectName: "FDN-REPORT: dashboard industrial",
-      projectDesc: "Dashboard interactivo para analizar producción industrial, eficiencia de líneas, calidad y tendencias temporales.",
+      projectDesc:
+        "Dashboard interactivo para analizar producción industrial, eficiencia de líneas, calidad y tendencias temporales.",
       footerLink: [
         {
           name: "Ver repositorio",
@@ -240,9 +247,11 @@ const bigProjects = {
       ]
     },
     {
-      image: "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=900&q=80",
+      image:
+        "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=900&q=80",
       projectName: "Sistemas de gestión en C y Java",
-      projectDesc: "Proyectos académicos con estructuras dinámicas, algoritmos de búsqueda y ordenamiento, persistencia en archivos y arquitectura MVC.",
+      projectDesc:
+        "Proyectos académicos con estructuras dinámicas, algoritmos de búsqueda y ordenamiento, persistencia en archivos y arquitectura MVC.",
       footerLink: [
         {
           name: "Ver repositorio C",
@@ -255,9 +264,11 @@ const bigProjects = {
       ]
     },
     {
-      image: "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=900&q=80",
+      image:
+        "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=900&q=80",
       projectName: "Secretaría de Adicciones",
-      projectDesc: "Rediseño responsive de un sitio gubernamental con foco en accesibilidad, UX, Flexbox, Grid y animaciones.",
+      projectDesc:
+        "Rediseño responsive de un sitio gubernamental con foco en accesibilidad, UX, Flexbox, Grid y animaciones.",
       footerLink: [
         {
           name: "Ver repositorio",
@@ -274,12 +285,14 @@ const bigProjects = {
 
 const achievementSection = {
   title: emoji("Logros y certificaciones"),
-  subtitle: "Formación y certificaciones que respaldan mi perfil técnico y profesional.",
+  subtitle:
+    "Formación y certificaciones que respaldan mi perfil técnico y profesional.",
 
   achievementsCards: [
     {
       title: "Fundamentos de Inteligencia Artificial de AWS",
-      subtitle: "Certificación de Amazon Web Services en fundamentos de inteligencia artificial.",
+      subtitle:
+        "Certificación de Amazon Web Services en fundamentos de inteligencia artificial.",
       image: awsLogo,
       imageAlt: "AWS",
       footerLink: [
@@ -291,7 +304,8 @@ const achievementSection = {
     },
     {
       title: "Ingeniería de Datos en AWS",
-      subtitle: "Certificación de Amazon Web Services enfocada en ingeniería de datos en la nube.",
+      subtitle:
+        "Certificación de Amazon Web Services enfocada en ingeniería de datos en la nube.",
       image: awsLogo,
       imageAlt: "AWS",
       footerLink: [
@@ -303,7 +317,8 @@ const achievementSection = {
     },
     {
       title: "Certificado Profesional de Ciencia de Datos de IBM",
-      subtitle: "Certificación profesional de IBM y Coursera en ciencia de datos.",
+      subtitle:
+        "Certificación profesional de IBM y Coursera en ciencia de datos.",
       image: ibmLogo,
       imageAlt: "Data Science",
       footerLink: [
@@ -345,8 +360,7 @@ const achievementSection = {
 
 const blogSection = {
   title: "Blog",
-  subtitle:
-    "Me gusta desarrollar proyectos y compartir lo que aprendo.",
+  subtitle: "Me gusta desarrollar proyectos y compartir lo que aprendo.",
   displayMediumBlogs: false, // Set true to display fetched medium blogs instead of hardcoded ones
   blogs: [
     {

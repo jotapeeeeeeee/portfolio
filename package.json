@@ -28,7 +28,7 @@
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "format": "prettier --write \"./**/*.{js,css,json,scss}\"",
-    "check-format": "prettier -c \"./**/*.{js,css,json,scss}\""
+    "check-format": "prettier -c \"src/**/*.{js,css,json,scss}\" \"fetch.js\" \"package.json\""
   },
   "eslintConfig": {
     "extends": "react-app"

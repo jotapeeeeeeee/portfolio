@@ -100,10 +100,7 @@ if (
   req.end();
 }
 
-if (
-  MEDIUM_USERNAME &&
-  MEDIUM_USERNAME !== "YOU MEDIUM USERNAME HERE"
-) {
+if (MEDIUM_USERNAME && MEDIUM_USERNAME !== "YOU MEDIUM USERNAME HERE") {
   console.log(`Fetching Medium blogs data for ${MEDIUM_USERNAME}`);
   const options = {
     hostname: "api.rss2json.com",
