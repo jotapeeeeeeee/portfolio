@@ -1,0 +1,41 @@
+{
+  "files": {
+    "main.css": "/portfolio/static/css/main.c8de33a0.css",
+    "main.js": "/portfolio/static/js/main.7619ff1a.js",
+    "static/css/64.bba8fa55.chunk.css": "/portfolio/static/css/64.bba8fa55.chunk.css",
+    "static/js/64.56dc6704.chunk.js": "/portfolio/static/js/64.56dc6704.chunk.js",
+    "static/css/769.b3cbb36b.chunk.css": "/portfolio/static/css/769.b3cbb36b.chunk.css",
+    "static/js/769.bf8b4c79.chunk.js": "/portfolio/static/js/769.bf8b4c79.chunk.js",
+    "static/media/Montserrat-Regular.ttf": "/portfolio/static/media/Montserrat-Regular.3cd786652b8a2e9d41f2.ttf",
+    "static/media/profilePhoto.jpeg": "/portfolio/static/media/profilePhoto.18432cea567db87a8ae2.jpeg",
+    "static/media/Agustina.woff": "/portfolio/static/media/Agustina.eb0c59dda4cc308cba96.woff",
+    "static/media/resume.pdf": "/portfolio/static/media/resume.c88249330a6cf3e69d44.pdf",
+    "static/media/manOnTable.svg": "/portfolio/static/media/manOnTable.8f117eb207e57ed8f89d67d595aceb45.svg",
+    "static/media/untlogo.jpg": "/portfolio/static/media/untlogo.519bfbb77ae7ec1a55eb.jpg",
+    "static/media/awslogo.png": "/portfolio/static/media/awslogo.316da603b6d42393e022.png",
+    "static/media/contactMailDark.svg": "/portfolio/static/media/contactMailDark.1db650d351729a0f17b4e3104e6a7b7a.svg",
+    "static/media/developerActivity.svg": "/portfolio/static/media/developerActivity.2c0445cae86f4243433a2f5a22b2c031.svg",
+    "static/media/ipsstlogo.jpg": "/portfolio/static/media/ipsstlogo.36e056915ee970b1f8c2.jpg",
+    "static/media/efsetlogo.png": "/portfolio/static/media/efsetlogo.5b5068de374fe303d7a4.png",
+    "static/media/googlelogo.webp": "/portfolio/static/media/googlelogo.f655bac18db6802d0f16.webp",
+    "static/media/skill.svg": "/portfolio/static/media/skill.35a147662ab0a1d15e579690446e0258.svg",
+    "index.html": "/portfolio/index.html",
+    "static/media/powerBiLogo.svg": "/portfolio/static/media/powerBiLogo.216077991a5cfd2c65f42f600f12158d.svg",
+    "static/media/javaLogo.svg": "/portfolio/static/media/javaLogo.a751bad6c81431ab4dd6fa6632a65540.svg",
+    "static/media/pysparkLogo.svg": "/portfolio/static/media/pysparkLogo.bfab595a73b6bdbfed358dfaedbaffb9.svg",
+    "static/media/mindriftlogo.avif": "/portfolio/static/media/mindriftlogo.2e785fb81b89d6466eb5.avif",
+    "static/media/talksCardBack.svg": "/portfolio/static/media/talksCardBack.73ed1545d58273ba64b0.svg",
+    "static/media/pandasLogo.svg": "/portfolio/static/media/pandasLogo.8f75ffe747f823efc5af786c76fdb7a2.svg",
+    "static/media/databricksLogo.svg": "/portfolio/static/media/databricksLogo.36c6ee4bd27582e8d57439de1fe6584c.svg",
+    "main.c8de33a0.css.map": "/portfolio/static/css/main.c8de33a0.css.map",
+    "main.7619ff1a.js.map": "/portfolio/static/js/main.7619ff1a.js.map",
+    "64.bba8fa55.chunk.css.map": "/portfolio/static/css/64.bba8fa55.chunk.css.map",
+    "64.56dc6704.chunk.js.map": "/portfolio/static/js/64.56dc6704.chunk.js.map",
+    "769.b3cbb36b.chunk.css.map": "/portfolio/static/css/769.b3cbb36b.chunk.css.map",
+    "769.bf8b4c79.chunk.js.map": "/portfolio/static/js/769.bf8b4c79.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c8de33a0.css",
+    "static/js/main.7619ff1a.js"
+  ]
+}
