@@ -28,6 +28,16 @@ const Main = () => {
     useState(true);
 
   useEffect(() => {
+    document.documentElement.classList.toggle("dark-theme", isDark);
+    document.body.classList.toggle("dark-theme", isDark);
+
+    return () => {
+      document.documentElement.classList.remove("dark-theme");
+      document.body.classList.remove("dark-theme");
+    };
+  }, [isDark]);
+
+  useEffect(() => {
     if (splashScreen.enabled) {
       const splashTimer = setTimeout(
         () => setIsShowingSplashAnimation(false),
@@ -44,7 +54,7 @@ const Main = () => {
   };
 
   return (
-    <div className={isDark ? "dark-mode" : null}>
+    <div className={isDark ? "app-shell dark-mode" : "app-shell"}>
       <StyleProvider value={{isDark: isDark, changeTheme: changeTheme}}>
         {isShowingSplashAnimation && splashScreen.enabled ? (
           <SplashScreen />

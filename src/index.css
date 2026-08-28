@@ -20,11 +20,30 @@ html,
 body {
   scroll-behavior: smooth;
 }
+html,
+body,
+#root {
+  min-height: 100%;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  overscroll-behavior-x: none;
+}
 body {
   margin: 0;
   font: 19px / 23px Montserrat, "Montserrat", sans-serif;
+  background-color: #fff;
+  color: #000;
+  color-scheme: light;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+html.dark-theme,
+body.dark-theme {
+  background-color: #171c28;
+  color: #fff;
+  color-scheme: dark;
+  scrollbar-color: #5f6675 #171c28;
 }
 /* Media Query */
 @media (max-width: 1380px) {

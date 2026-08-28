@@ -1,17 +1,29 @@
 .splash-container {
+  box-sizing: border-box;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   min-height: 100vh;
+  overflow: hidden;
+  padding: 24px 16px;
+  text-align: center;
+  width: 100vw;
 }
 
 .splash-animation-container {
+  align-items: center;
+  display: flex;
   height: 50vh;
+  justify-content: center;
+  max-width: 100%;
+  width: 420px;
 }
 
 .splash-title-container {
   font-size: 2.5rem;
+  max-width: 100%;
+  overflow-wrap: anywhere;
   text-decoration: none;
 }
 .splash-title {
@@ -20,4 +32,15 @@
   font-variant-ligatures: no-common-ligatures;
   -webkit-font-variant-ligatures: no-common-ligatures;
   padding: 0 20px;
+}
+
+@media (max-width: 480px) {
+  .splash-animation-container {
+    height: 42vh;
+    width: 100%;
+  }
+
+  .splash-title-container {
+    font-size: 1.8rem;
+  }
 }

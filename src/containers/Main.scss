@@ -3,5 +3,56 @@
 .dark-mode {
   background-color: $darkBackground;
   color: white;
-  transition: "0.1s";
+  transition: background-color 0.1s ease, color 0.1s ease;
+}
+
+.app-shell {
+  box-sizing: border-box;
+  min-height: 100vh;
+  overflow-x: hidden;
+  width: 100vw;
+  max-width: 100vw;
+  background-color: $lightBackground1;
+  color: $textColor;
+}
+
+.app-shell.dark-mode {
+  background-color: $darkBackground;
+  color: $textColorDark;
+}
+
+.app-shell.dark-mode .header,
+.app-shell.dark-mode .certificate-card,
+.app-shell.dark-mode .blog-container,
+.app-shell.dark-mode .project-card,
+.app-shell.dark-mode .experience-card,
+.app-shell.dark-mode .repo-card-div {
+  background-color: $darkBackground;
+}
+
+@media (max-width: 768px) {
+  .app-shell {
+    min-width: 0;
+  }
+
+  .app-shell .main,
+  .app-shell .greet-main {
+    box-sizing: border-box;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 16px;
+    padding-right: 16px;
+    width: 100%;
+  }
+
+  .app-shell .projects-container,
+  .app-shell .achievement-cards-div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .app-shell img,
+  .app-shell iframe,
+  .app-shell svg {
+    max-width: 100%;
+  }
 }
