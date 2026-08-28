@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.c8de33a0.css",
-    "main.js": "/portfolio/static/js/main.7619ff1a.js",
+    "main.css": "/portfolio/static/css/main.0c5fd85b.css",
+    "main.js": "/portfolio/static/js/main.a5ae1851.js",
     "static/css/64.bba8fa55.chunk.css": "/portfolio/static/css/64.bba8fa55.chunk.css",
     "static/js/64.56dc6704.chunk.js": "/portfolio/static/js/64.56dc6704.chunk.js",
     "static/css/769.b3cbb36b.chunk.css": "/portfolio/static/css/769.b3cbb36b.chunk.css",
@@ -27,15 +27,15 @@
     "static/media/talksCardBack.svg": "/portfolio/static/media/talksCardBack.73ed1545d58273ba64b0.svg",
     "static/media/pandasLogo.svg": "/portfolio/static/media/pandasLogo.8f75ffe747f823efc5af786c76fdb7a2.svg",
     "static/media/databricksLogo.svg": "/portfolio/static/media/databricksLogo.36c6ee4bd27582e8d57439de1fe6584c.svg",
-    "main.c8de33a0.css.map": "/portfolio/static/css/main.c8de33a0.css.map",
-    "main.7619ff1a.js.map": "/portfolio/static/js/main.7619ff1a.js.map",
+    "main.0c5fd85b.css.map": "/portfolio/static/css/main.0c5fd85b.css.map",
+    "main.a5ae1851.js.map": "/portfolio/static/js/main.a5ae1851.js.map",
     "64.bba8fa55.chunk.css.map": "/portfolio/static/css/64.bba8fa55.chunk.css.map",
     "64.56dc6704.chunk.js.map": "/portfolio/static/js/64.56dc6704.chunk.js.map",
     "769.b3cbb36b.chunk.css.map": "/portfolio/static/css/769.b3cbb36b.chunk.css.map",
     "769.bf8b4c79.chunk.js.map": "/portfolio/static/js/769.bf8b4c79.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.c8de33a0.css",
-    "static/js/main.7619ff1a.js"
+    "static/css/main.0c5fd85b.css",
+    "static/js/main.a5ae1851.js"
   ]
 }
